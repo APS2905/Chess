@@ -1,0 +1,50 @@
+img {
+  display: flex;
+  width: 80px;
+  height: 80px;
+}
+.column {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  -webkit-user-select: none;
+  -moz-user-select: none; 
+  -ms-user-select: none; 
+  user-select: none; 
+}
+.row {
+  display: flex;
+  cursor: grab;
+}
+.selected {
+  background-color: #baca44;
+  cursor: grabbing;
+}
+
+.even {
+  background-color: #769656;
+}
+
+.odd {
+  background-color: #eeeed2;
+}
+.pieceselected {
+  background-color: #ca6e44;
+  cursor: grabbing;
+}
+.dot {
+cursor: grabbing;
+  border-radius: 50%;
+  background-color: #d6d6bd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+  height: 50px;
+  width: 50px;
+}
+.pieces{
+  pointer-events: none;
+}
